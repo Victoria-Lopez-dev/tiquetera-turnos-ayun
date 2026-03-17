@@ -1,0 +1,11 @@
+ {
+    "name": "Juana Pérez",
+    "email": "juana.perez@mail.com",
+    "phone": 1123456789,
+    "country": "Argentina",
+    "address": "Av. Siempre Viva 742",
+    "city": "Buenos Aires",
+    "isAdmin": true,
+    "isActive": true,
+    "password":"Password123!"
+}
